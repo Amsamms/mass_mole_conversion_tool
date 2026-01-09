@@ -1,0 +1,16 @@
+Test_Case,Component,Mole_Percent,Mass_Percent_Expected,LHV_MJ_kg,Notes
+Test Case 1: Natural Gas,Methane,90.0,79.16,50.01,CH4
+Test Case 1: Natural Gas,Ethane,5.0,8.25,47.49,C2H6
+Test Case 1: Natural Gas,Propane,3.0,7.26,46.35,C3H8
+Test Case 1: Natural Gas,Carbon dioxide,2.0,4.83,0.00,CO2 - non-combustible
+Test Case 2: H2/O2 Conversion,Hydrogen,50.0,5.94,119.96,H2
+Test Case 2: H2/O2 Conversion,Oxygen,50.0,94.06,0.00,O2 - non-combustible
+Test Case 3: Pure Methane,Methane,100.0,100.00,50.01,Single component
+
+Expected_Results_Test1,Average_MW,Expected_Value,Units,
+Expected_Results_Test1,18.24,g/mol,
+Expected_Results_Test1,Stream LHV (mass),46.47,MJ/kg
+Expected_Results_Test1,Stream LHV (volume),37.85,MJ/m³
+Expected_Results_Test2,Average_MW,17.01,g/mol
+Expected_Results_Test3,Stream LHV (mass),50.01,MJ/kg
+Expected_Results_Test3,Stream LHV (volume),35.88,MJ/m³

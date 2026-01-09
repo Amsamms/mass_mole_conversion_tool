@@ -1,0 +1,161 @@
+ID,Name,Formula,MW,LHV_mass,LHV_vol,Category,CAS,Source
+1,Methane,CH4,16.04,50.01,35.88,Alkanes,74-82-8,NIST
+2,Ethane,C2H6,30.07,47.49,63.76,Alkanes,74-84-0,NIST
+3,Propane,C3H8,44.1,46.35,91.26,Alkanes,74-98-6,NIST
+4,n-Butane,C4H10,58.12,45.75,118.68,Alkanes,106-97-8,NIST
+5,Isobutane,C4H10,58.12,45.57,118.21,Alkanes,75-28-5,NIST
+6,n-Pentane,C5H12,72.15,45.35,146.18,Alkanes,109-66-0,NIST
+7,Isopentane,C5H12,72.15,45.24,145.83,Alkanes,78-78-4,NIST
+8,Neopentane,C5H12,72.15,45.0,145.05,Alkanes,463-82-1,NIST
+9,n-Hexane,C6H14,86.18,45.1,173.63,Alkanes,110-54-3,NIST
+10,n-Heptane,C7H16,100.2,44.93,201.04,Alkanes,142-82-5,NIST
+11,n-Octane,C8H18,114.23,44.79,228.49,Alkanes,111-65-9,NIST
+12,n-Nonane,C9H20,128.26,44.68,255.94,Alkanes,111-84-2,NIST
+13,n-Decane,C10H22,142.28,44.6,283.52,Alkanes,124-18-5,NIST
+14,2-Methylpentane,C6H14,86.18,44.98,173.16,Alkanes,107-83-5,NIST
+15,"2,2-Dimethylbutane",C6H14,86.18,44.84,172.62,Alkanes,75-83-2,NIST
+16,Ethene (Ethylene),C2H4,28.05,47.16,59.09,Alkenes,74-85-1,NIST
+17,Propene (Propylene),C3H6,42.08,45.78,86.04,Alkenes,115-07-1,NIST
+18,1-Butene,C4H8,56.11,45.31,113.53,Alkenes,106-98-9,NIST
+19,2-Butene (cis),C4H8,56.11,45.17,113.18,Alkenes,590-18-1,NIST
+20,2-Butene (trans),C4H8,56.11,45.12,113.05,Alkenes,624-64-6,NIST
+21,Isobutene,C4H8,56.11,45.05,112.88,Alkenes,115-11-7,NIST
+22,1-Pentene,C5H10,70.13,44.98,140.84,Alkenes,109-67-1,NIST
+23,1-Hexene,C6H12,84.16,44.79,168.35,Alkenes,592-41-6,NIST
+24,1-Heptene,C7H14,98.19,44.66,195.81,Alkenes,592-76-7,NIST
+25,1-Octene,C8H16,112.21,44.56,223.32,Alkenes,111-66-0,NIST
+26,1-Decene,C10H20,140.27,44.42,278.32,Alkenes,872-05-9,NIST
+27,"1,3-Butadiene",C4H6,54.09,44.61,107.74,Alkenes,106-99-0,NIST
+28,Acetylene (Ethyne),C2H2,26.04,48.22,56.07,Alkynes,74-86-2,NIST
+29,Propyne,C3H4,40.06,46.19,82.63,Alkynes,74-99-7,NIST
+30,1-Butyne,C4H6,54.09,45.59,110.11,Alkynes,107-00-6,NIST
+31,2-Butyne,C4H6,54.09,45.42,109.7,Alkynes,503-17-3,NIST
+32,1-Pentyne,C5H8,68.12,45.11,137.2,Alkynes,627-19-0,NIST
+33,1-Hexyne,C6H10,82.14,44.89,164.67,Alkynes,693-02-7,NIST
+34,Benzene,C6H6,78.11,40.14,140.06,Aromatics,71-43-2,NIST
+35,Toluene,C7H8,92.14,40.52,166.78,Aromatics,108-88-3,NIST
+36,o-Xylene,C8H10,106.17,40.81,193.54,Aromatics,95-47-6,NIST
+37,m-Xylene,C8H10,106.17,40.78,193.4,Aromatics,108-38-3,NIST
+38,p-Xylene,C8H10,106.17,40.77,193.35,Aromatics,106-42-3,NIST
+39,Ethylbenzene,C8H10,106.17,40.93,194.11,Aromatics,100-41-4,NIST
+40,Styrene,C8H8,104.15,40.5,188.36,Aromatics,100-42-5,NIST
+41,Cumene (Isopropylbenzene),C9H12,120.19,41.2,221.15,Aromatics,98-82-8,NIST
+42,"1,2,4-Trimethylbenzene",C9H12,120.19,40.98,220.0,Aromatics,95-63-6,NIST
+43,"1,3,5-Trimethylbenzene",C9H12,120.19,40.94,219.78,Aromatics,108-67-8,NIST
+44,Naphthalene,C10H8,128.17,38.94,222.99,Aromatics,91-20-3,NIST
+45,Biphenyl,C12H10,154.21,39.42,271.57,Aromatics,92-52-4,NIST
+46,Anthracene,C14H10,178.23,38.52,306.6,Aromatics,120-12-7,NIST
+47,Phenanthrene,C14H10,178.23,38.48,306.28,Aromatics,85-01-8,NIST
+48,n-Propylbenzene,C9H12,120.19,41.08,220.53,Aromatics,103-65-1,NIST
+49,Cyclopropane,C3H6,42.08,46.51,87.41,Cyclic Hydrocarbons,75-19-4,NIST
+50,Cyclobutane,C4H8,56.11,45.71,114.53,Cyclic Hydrocarbons,287-23-0,NIST
+51,Cyclopentane,C5H10,70.13,44.64,139.77,Cyclic Hydrocarbons,287-92-3,NIST
+52,Cyclohexane,C6H12,84.16,43.81,164.67,Cyclic Hydrocarbons,110-82-7,NIST
+53,Methylcyclopentane,C6H12,84.16,44.1,165.76,Cyclic Hydrocarbons,96-37-7,NIST
+54,Methylcyclohexane,C7H14,98.19,43.37,190.14,Cyclic Hydrocarbons,108-87-2,NIST
+55,Ethylcyclohexane,C8H16,112.21,43.22,216.6,Cyclic Hydrocarbons,1678-91-7,NIST
+56,Decalin (Decahydronaphthalene),C10H18,138.25,42.62,263.19,Cyclic Hydrocarbons,91-17-8,NIST
+57,Methanol,CH3OH,32.04,19.93,28.52,Alcohols & Phenols,67-56-1,NIST
+58,Ethanol,C2H5OH,46.07,26.81,55.15,Alcohols & Phenols,64-17-5,NIST
+59,1-Propanol,C3H7OH,60.1,30.68,82.35,Alcohols & Phenols,71-23-8,NIST
+60,2-Propanol (Isopropanol),C3H7OH,60.1,30.45,81.73,Alcohols & Phenols,67-63-0,NIST
+61,1-Butanol,C4H9OH,74.12,33.08,109.49,Alcohols & Phenols,71-36-3,NIST
+62,2-Butanol,C4H9OH,74.12,32.85,108.73,Alcohols & Phenols,78-92-2,NIST
+63,tert-Butanol,C4H9OH,74.12,32.58,107.84,Alcohols & Phenols,75-65-0,NIST
+64,1-Pentanol,C5H11OH,88.15,34.73,136.71,Alcohols & Phenols,71-41-0,NIST
+65,1-Hexanol,C6H13OH,102.17,36.0,164.24,Alcohols & Phenols,111-27-3,NIST
+66,1-Octanol,C8H17OH,130.23,37.72,219.4,Alcohols & Phenols,111-87-5,NIST
+67,Phenol,C6H5OH,94.11,32.45,136.39,Alcohols & Phenols,108-95-2,NIST
+68,o-Cresol,C7H7OH,108.14,33.54,161.99,Alcohols & Phenols,95-48-7,NIST
+69,Ethylene glycol,C2H6O2,62.07,16.96,47.01,Alcohols & Phenols,107-21-1,NIST
+70,Propylene glycol,C3H8O2,76.09,20.51,69.71,Alcohols & Phenols,57-55-6,NIST
+71,Glycerol,C3H8O3,92.09,16.07,66.08,Alcohols & Phenols,56-81-5,NIST
+72,Formic acid,HCOOH,46.03,5.53,11.36,Carboxylic Acids,64-18-6,NIST
+73,Acetic acid,CH3COOH,60.05,14.56,39.05,Carboxylic Acids,64-19-7,NIST
+74,Propionic acid,C2H5COOH,74.08,20.64,68.3,Carboxylic Acids,79-09-4,NIST
+75,Butyric acid,C3H7COOH,88.11,24.78,97.48,Carboxylic Acids,107-92-6,NIST
+76,Valeric acid,C4H9COOH,102.13,27.75,126.55,Carboxylic Acids,109-52-4,NIST
+77,Hexanoic acid,C5H11COOH,116.16,29.96,155.38,Carboxylic Acids,142-62-1,NIST
+78,Heptanoic acid,C6H13COOH,130.18,31.62,183.85,Carboxylic Acids,111-14-8,NIST
+79,Octanoic acid,C7H15COOH,144.21,32.9,211.91,Carboxylic Acids,124-07-2,NIST
+80,Benzoic acid,C6H5COOH,122.12,26.41,144.04,Carboxylic Acids,65-85-0,NIST
+81,Oleic acid,C18H34O2,282.46,39.3,495.63,Carboxylic Acids,112-80-1,NIST
+82,Formaldehyde,HCHO,30.03,17.28,23.18,Aldehydes & Ketones,50-00-0,NIST
+83,Acetaldehyde,CH3CHO,44.05,24.37,47.93,Aldehydes & Ketones,75-07-0,NIST
+84,Propionaldehyde,C2H5CHO,58.08,28.89,74.92,Aldehydes & Ketones,123-38-6,NIST
+85,Butyraldehyde,C3H7CHO,72.11,31.61,101.79,Aldehydes & Ketones,123-72-8,NIST
+86,Benzaldehyde,C6H5CHO,106.12,31.11,147.42,Aldehydes & Ketones,100-52-7,NIST
+87,Acetone,(CH3)2CO,58.08,28.55,74.04,Aldehydes & Ketones,67-64-1,NIST
+88,Methyl ethyl ketone (MEK),C2H5COCH3,72.11,31.4,101.11,Aldehydes & Ketones,78-93-3,NIST
+89,Methyl isobutyl ketone (MIBK),(CH3)2CHCH2COCH3,100.16,34.49,154.23,Aldehydes & Ketones,108-10-1,NIST
+90,Cyclohexanone,C6H10O,98.14,33.04,144.8,Aldehydes & Ketones,108-94-1,NIST
+91,Acetophenone,C6H5COCH3,120.15,32.23,172.95,Aldehydes & Ketones,98-86-2,NIST
+92,Dimethyl ether,CH3OCH3,46.07,28.84,59.34,Ethers & Esters,115-10-6,NIST
+93,Diethyl ether,C2H5OC2H5,74.12,33.88,112.14,Ethers & Esters,60-29-7,NIST
+94,Methyl tert-butyl ether (MTBE),(CH3)3COCH3,88.15,35.07,138.07,Ethers & Esters,1634-04-4,NIST
+95,Ethyl tert-butyl ether (ETBE),(CH3)3COC2H5,102.17,36.28,165.52,Ethers & Esters,637-92-3,NIST
+96,Tetrahydrofuran (THF),C4H8O,72.11,32.14,103.5,Ethers & Esters,109-99-9,NIST
+97,"1,4-Dioxane",C4H8O2,88.11,25.54,100.48,Ethers & Esters,123-91-1,NIST
+98,Methyl formate,HCOOCH3,60.05,15.36,41.19,Ethers & Esters,107-31-3,NIST
+99,Ethyl formate,HCOOC2H5,74.08,20.24,66.98,Ethers & Esters,109-94-4,NIST
+100,Methyl acetate,CH3COOCH3,74.08,19.69,65.16,Ethers & Esters,79-20-9,NIST
+101,Ethyl acetate,CH3COOC2H5,88.11,23.38,91.98,Ethers & Esters,141-78-6,NIST
+102,Butyl acetate,CH3COO(CH2)3CH3,116.16,27.54,142.85,Ethers & Esters,123-86-4,NIST
+103,Vinyl acetate,CH3COOCH=CH2,86.09,23.47,90.21,Ethers & Esters,108-05-4,NIST
+104,Ammonia,NH3,17.03,18.57,14.12,Amines & Amides,7664-41-7,NIST
+105,Methylamine,CH3NH2,31.06,28.2,39.11,Amines & Amides,74-89-5,NIST
+106,Dimethylamine,(CH3)2NH,45.08,34.06,68.56,Amines & Amides,124-40-3,NIST
+107,Trimethylamine,(CH3)3N,59.11,37.07,97.85,Amines & Amides,75-50-3,NIST
+108,Ethylamine,C2H5NH2,45.08,33.11,66.65,Amines & Amides,75-04-7,NIST
+109,Aniline,C6H5NH2,93.13,35.28,146.78,Amines & Amides,62-53-3,NIST
+110,Formamide,HCONH2,45.04,12.51,25.16,Amines & Amides,75-12-7,NIST
+111,Acetamide,CH3CONH2,59.07,18.23,48.08,Amines & Amides,60-35-5,NIST
+112,Chloromethane,CH3Cl,50.49,12.14,27.37,Halogenated Compounds,74-87-3,NIST
+113,Dichloromethane,CH2Cl2,84.93,5.83,22.12,Halogenated Compounds,75-09-2,NIST
+114,Chloroform,CHCl3,119.38,3.14,16.74,Halogenated Compounds,67-66-3,NIST
+115,Carbon tetrachloride,CCl4,153.82,0.42,2.88,Halogenated Compounds,56-23-5,NIST
+116,Chloroethane,C2H5Cl,64.51,18.71,53.91,Halogenated Compounds,75-00-3,NIST
+117,"1,2-Dichloroethane",ClCH2CH2Cl,98.96,11.26,49.77,Halogenated Compounds,107-06-2,NIST
+118,Vinyl chloride,CH2=CHCl,62.5,18.1,50.52,Halogenated Compounds,75-01-4,NIST
+119,Bromomethane,CH3Br,94.94,7.73,32.76,Halogenated Compounds,74-83-9,NIST
+120,Chlorobenzene,C6H5Cl,112.56,27.82,139.88,Halogenated Compounds,108-90-7,NIST
+121,"1,1,1-Trichloroethane",CH3CCl3,133.4,7.12,42.44,Halogenated Compounds,71-55-6,NIST
+122,Trichloroethylene,ClCH=CCl2,131.39,7.75,45.47,Halogenated Compounds,79-01-6,NIST
+123,Tetrachloroethylene,Cl2C=CCl2,165.83,4.09,30.29,Halogenated Compounds,127-18-4,NIST
+124,Hydrogen,H2,2.02,119.96,10.82,Industrial Gases,1333-74-0,NIST
+125,Oxygen,O2,32.0,0.0,0.0,Industrial Gases,7782-44-7,NIST
+126,Nitrogen,N2,28.01,0.0,0.0,Industrial Gases,7727-37-9,NIST
+127,Carbon monoxide,CO,28.01,10.11,12.64,Industrial Gases,630-08-0,NIST
+128,Carbon dioxide,CO2,44.01,0.0,0.0,Industrial Gases,124-38-9,NIST
+129,Hydrogen sulfide,H2S,34.08,15.21,23.16,Industrial Gases,7783-06-4,NIST
+130,Sulfur dioxide,SO2,64.07,0.0,0.0,Industrial Gases,7446-09-5,NIST
+131,Nitric oxide,NO,30.01,0.0,0.0,Industrial Gases,10102-43-9,NIST
+132,Nitrogen dioxide,NO2,46.01,0.0,0.0,Industrial Gases,10102-44-0,NIST
+133,Argon,Ar,39.95,0.0,0.0,Industrial Gases,7440-37-1,NIST
+134,Hydrogen chloride,HCl,36.46,0.0,0.0,Inorganic Acids & Bases,7647-01-0,NIST
+135,Sulfuric acid,H2SO4,98.08,0.0,0.0,Inorganic Acids & Bases,7664-93-9,NIST
+136,Nitric acid,HNO3,63.01,0.0,0.0,Inorganic Acids & Bases,7697-37-2,NIST
+137,Phosphoric acid,H3PO4,98.0,0.0,0.0,Inorganic Acids & Bases,7664-38-2,NIST
+138,Sodium hydroxide,NaOH,40.0,0.0,0.0,Inorganic Acids & Bases,1310-73-2,NIST
+139,Potassium hydroxide,KOH,56.11,0.0,0.0,Inorganic Acids & Bases,1310-58-3,NIST
+140,Ammonium hydroxide,NH4OH,35.05,0.0,0.0,Inorganic Acids & Bases,1336-21-6,NIST
+141,Calcium hydroxide,Ca(OH)2,74.09,0.0,0.0,Inorganic Acids & Bases,1305-62-0,NIST
+142,Water,H2O,18.02,0.0,0.0,Common Solvents,7732-18-5,NIST
+143,Acetonitrile,CH3CN,41.05,27.68,50.7,Common Solvents,75-05-8,NIST
+144,Dimethylformamide (DMF),(CH3)2NCHO,73.09,22.73,74.19,Common Solvents,68-12-2,NIST
+145,Dimethyl sulfoxide (DMSO),(CH3)2SO,78.13,20.28,70.75,Common Solvents,67-68-5,NIST
+146,N-Methyl-2-pyrrolidone (NMP),C5H9NO,99.13,28.42,125.83,Common Solvents,872-50-4,NIST
+147,Pyridine,C5H5N,79.1,33.57,118.59,Common Solvents,110-86-1,NIST
+148,Nitromethane,CH3NO2,61.04,10.52,28.67,Common Solvents,75-52-5,NIST
+149,Nitrobenzene,C6H5NO2,123.11,24.32,133.7,Common Solvents,98-95-3,NIST
+150,2-Ethoxyethanol,C4H10O2,90.12,25.11,101.07,Common Solvents,110-80-5,NIST
+151,Morpholine,C4H9NO,87.12,29.89,116.32,Common Solvents,110-91-8,NIST
+152,Sulfur (rhombic),S,32.07,9.16,0.0,Miscellaneous,7704-34-9,NIST
+153,Carbon disulfide,CS2,76.14,13.36,45.42,Miscellaneous,75-15-0,NIST
+154,Carbonyl sulfide,COS,60.07,11.04,29.62,Miscellaneous,463-58-1,NIST
+155,Urea,CO(NH2)2,60.06,10.53,0.0,Miscellaneous,57-13-6,NIST
+156,Hydrazine,N2H4,32.05,16.29,23.3,Miscellaneous,302-01-2,NIST
+157,Methylhydrazine,CH3NHNH2,46.07,26.76,55.03,Miscellaneous,60-34-4,NIST
+158,Ethylene oxide,C2H4O,44.05,27.69,54.47,Miscellaneous,75-21-8,NIST
+159,Propylene oxide,C3H6O,58.08,30.76,79.78,Miscellaneous,75-56-9,NIST
+160,Acrylonitrile,CH2=CHCN,53.06,32.65,77.37,Miscellaneous,107-13-1,NIST

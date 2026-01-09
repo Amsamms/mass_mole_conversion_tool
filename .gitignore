@@ -1,0 +1,84 @@
+# General
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+*.iml
+.project
+.classpath
+.c9/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+*.xlk
+.~lock.*.#
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv
+venv/
+ENV/
+env/
+
+# Node (if any)
+node_modules/
+package-lock.json
+npm-debug.log
+yarn-error.log
+
+# Virtual environments
+venv/
+.env
+.env.local
+
+# Temporary files
+*.log
+*.bak
+*.backup
+
+# Output and generated files (except Excel)
+output/*.log
+data/*.backup
+
+# Keep Excel files tracked (don't ignore .xlsx)
+# But ignore temporary Excel lock files
