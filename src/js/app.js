@@ -217,6 +217,21 @@ function updateCompoundValue(compoundId, value) {
     }
 }
 
+function updateCompoundValueLive(compoundId, value) {
+    const entry = appState.composition.entries.find(e => e.compoundId === compoundId);
+    if (entry) {
+        // Only update if the input is a valid number (or empty string)
+        if (value === '' || !isNaN(parseFloat(value))) {
+            let numValue = parseFloat(value);
+            if (isNaN(numValue)) {
+                numValue = 0;
+            }
+            entry.inputValue = Math.max(0, Math.min(100, numValue));
+        }
+        // Don't recalculate on every keystroke - just update the internal state
+    }
+}
+
 function switchBasis(newBasis) {
     if (appState.composition.inputBasis === newBasis) {
         return;
@@ -359,8 +374,8 @@ function renderCompositionTable() {
                         pattern="[0-9.]*"
                         value="${formatNumber(entry.inputValue)}"
                         placeholder="0.00"
+                        oninput="updateCompoundValueLive(${compound.id}, this.value)"
                         onchange="updateCompoundValue(${compound.id}, this.value)"
-                        onblur="updateCompoundValue(${compound.id}, this.value)"
                         title="Enter percentage value 0-100"
                     >
                 </td>
@@ -424,6 +439,7 @@ function escapeHtml(text) {
 window.selectCompound = selectCompound;
 window.removeCompound = removeCompound;
 window.updateCompoundValue = updateCompoundValue;
+window.updateCompoundValueLive = updateCompoundValueLive;
 
 /* ============================================================================
    Initialization
