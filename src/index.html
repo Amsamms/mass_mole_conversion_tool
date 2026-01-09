@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML Composition Calculator - Convert between mole% and mass% for chemical mixtures">
+    <title>Composition Calculator</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <h1>Chemical Composition Calculator</h1>
+            <p class="subtitle">Convert between mole% and mass% basis for gas mixtures</p>
+        </header>
+
+        <main class="app-layout">
+            <!-- Left Column: Compound Selection (Desktop) -->
+            <section class="compound-selector-section">
+                <h2>Select Components</h2>
+
+                <!-- Search and Filter Controls -->
+                <div class="search-controls">
+                    <div class="search-input-group">
+                        <input
+                            type="text"
+                            id="compoundSearch"
+                            class="search-input"
+                            placeholder="Search by name or formula (e.g., methane, CH₄)"
+                            aria-label="Search compounds"
+                        >
+                        <span class="search-hint">Type to search 150+ compounds</span>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="categoryFilter">Category:</label>
+                        <select id="categoryFilter" class="category-filter" aria-label="Filter by category">
+                            <option value="">All Categories</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Search Results -->
+                <div id="searchResults" class="search-results-container">
+                    <div class="results-placeholder">Search to find compounds</div>
+                </div>
+            </section>
+
+            <!-- Right Column: Composition Input and Results (Desktop) -->
+            <section class="composition-section">
+                <!-- Input Basis Toggle -->
+                <div class="basis-controls">
+                    <h2>Composition</h2>
+                    <div class="basis-toggle">
+                        <label>Input Basis:</label>
+                        <div class="toggle-group">
+                            <button id="moleBasisBtn" class="basis-btn basis-active" data-basis="mole">
+                                Mole %
+                            </button>
+                            <button id="massBasisBtn" class="basis-btn" data-basis="mass">
+                                Mass %
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Preset Selector -->
+                <div class="preset-controls">
+                    <label for="presetSelector">Load Preset:</label>
+                    <select id="presetSelector" class="preset-selector" aria-label="Load preset composition">
+                        <option value="">None - Manual Entry</option>
+                    </select>
+                </div>
+
+                <!-- Composition List -->
+                <div class="composition-list-wrapper">
+                    <table class="composition-table" id="compositionTable">
+                        <thead>
+                            <tr>
+                                <th>Compound</th>
+                                <th class="input-header" id="inputBasisHeader">Mole %</th>
+                                <th class="converted-header" id="convertedBasisHeader">Mass %</th>
+                                <th class="properties">MW (g/mol)</th>
+                                <th class="properties">LHV (MJ/kg)</th>
+                                <th class="actions">Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody id="compositionTableBody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+
+                    <div id="emptyCompositionState" class="empty-state">
+                        <p>No compounds selected yet. Search and select compounds to start.</p>
+                    </div>
+                </div>
+
+                <!-- Running Total -->
+                <div class="composition-footer">
+                    <div class="total-display" id="totalDisplay">
+                        <span class="total-label">Total:</span>
+                        <span id="totalValue" class="total-value">0.00%</span>
+                        <span id="totalStatus" class="total-status"></span>
+                    </div>
+                </div>
+
+                <!-- Stream Properties Results -->
+                <section class="stream-properties-section">
+                    <h2>Stream Properties</h2>
+                    <div class="properties-grid">
+                        <div class="property-card">
+                            <div class="property-label">Average Molecular Weight</div>
+                            <div class="property-value" id="avgMWValue">—</div>
+                            <div class="property-unit">g/mol</div>
+                        </div>
+
+                        <div class="property-card">
+                            <div class="property-label">Stream LHV (Mass Basis)</div>
+                            <div class="property-value" id="lhvMassValue">—</div>
+                            <div class="property-unit">MJ/kg</div>
+                        </div>
+
+                        <div class="property-card">
+                            <div class="property-label">Stream LHV (Volume Basis)</div>
+                            <div class="property-value" id="lhvVolumeValue">—</div>
+                            <div class="property-unit">MJ/m³</div>
+                        </div>
+                    </div>
+
+                    <div class="standard-conditions-note">
+                        <small>Volume-basis LHV calculated at standard conditions: 0°C, 1 atm (molar volume = 22.414 L/mol)</small>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
