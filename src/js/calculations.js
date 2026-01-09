@@ -118,7 +118,8 @@ export function calculateStreamProperties(composition, getCompound) {
     const averageMW = moleEntries.reduce((sum, e) => {
         const compound = getCompound(e.compoundId);
         if (!compound) return sum;
-        const molePercent = e.inputValue || e.convertedValue || 0;
+        // Use inputValue if inputBasis is mole, otherwise use convertedValue
+        const molePercent = inputBasis === 'mole' ? e.inputValue : e.convertedValue;
         return sum + (molePercent / 100) * compound.mw;
     }, 0);
 
@@ -126,7 +127,8 @@ export function calculateStreamProperties(composition, getCompound) {
     const lhvMass = massEntries.reduce((sum, e) => {
         const compound = getCompound(e.compoundId);
         if (!compound) return sum;
-        const massPercent = e.inputValue || e.convertedValue || 0;
+        // Use inputValue if inputBasis is mass, otherwise use convertedValue
+        const massPercent = inputBasis === 'mass' ? e.inputValue : e.convertedValue;
         return sum + (massPercent / 100) * compound.lhv_mass;
     }, 0);
 
@@ -136,7 +138,8 @@ export function calculateStreamProperties(composition, getCompound) {
     const lhvVolume = moleEntries.reduce((sum, e) => {
         const compound = getCompound(e.compoundId);
         if (!compound) return sum;
-        const molePercent = e.inputValue || e.convertedValue || 0;
+        // Use inputValue if inputBasis is mole, otherwise use convertedValue
+        const molePercent = inputBasis === 'mole' ? e.inputValue : e.convertedValue;
         const lhvVol = compound.lhv_mass * compound.mw / 22.414;
         return sum + (molePercent / 100) * lhvVol;
     }, 0);
