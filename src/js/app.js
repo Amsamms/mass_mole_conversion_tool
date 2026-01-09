@@ -202,9 +202,17 @@ function removeCompound(compoundId) {
 function updateCompoundValue(compoundId, value) {
     const entry = appState.composition.entries.find(e => e.compoundId === compoundId);
     if (entry) {
-        entry.inputValue = parseFloat(value) || 0;
-        // Clamp to 0-100
-        entry.inputValue = Math.max(0, Math.min(100, entry.inputValue));
+        // Parse the value - allow empty for editing
+        let numValue = parseFloat(value);
+
+        // If not a valid number, keep the old value or use 0
+        if (isNaN(numValue)) {
+            numValue = 0;
+        }
+
+        // Clamp to 0-100 range
+        entry.inputValue = Math.max(0, Math.min(100, numValue));
+
         recalculate();
     }
 }
@@ -346,14 +354,14 @@ function renderCompositionTable() {
                 </td>
                 <td class="input-value">
                     <input
-                        type="number"
-                        min="0"
-                        max="100"
-                        step="0.01"
-                        value="${formatNumber(entry.inputValue)}"
+                        type="text"
                         inputmode="decimal"
+                        pattern="[0-9.]*"
+                        value="${formatNumber(entry.inputValue)}"
+                        placeholder="0.00"
                         onchange="updateCompoundValue(${compound.id}, this.value)"
-                        oninput="updateCompoundValue(${compound.id}, this.value)"
+                        onblur="updateCompoundValue(${compound.id}, this.value)"
+                        title="Enter percentage value 0-100"
                     >
                 </td>
                 <td class="converted-value">

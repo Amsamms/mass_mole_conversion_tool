@@ -453,19 +453,23 @@ main {
     color: #065f46;
 }
 
-.composition-table input[type="number"] {
+.composition-table input[type="number"],
+.composition-table input[type="text"][inputmode="decimal"] {
     width: 100%;
-    min-width: 80px;
-    padding: var(--space-sm);
+    min-width: 90px;
+    padding: var(--space-sm) var(--space-md);
     font-size: var(--font-size-sm);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-sm);
     background-color: var(--color-input-bg);
     color: var(--color-text);
     text-align: center;
+    font-weight: 600;
+    letter-spacing: 0.5px;
 }
 
-.composition-table input[type="number"]:focus {
+.composition-table input[type="number"]:focus,
+.composition-table input[type="text"][inputmode="decimal"]:focus {
     outline: none;
     border-color: var(--color-primary);
     box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
