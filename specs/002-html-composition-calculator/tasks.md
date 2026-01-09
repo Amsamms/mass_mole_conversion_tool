@@ -51,14 +51,14 @@
 
 ### Implementation for User Story 1
 
-- [ ] T011 [US1] Create compound search input field with debounced event handler (150ms) in `src/index.html` and `src/js/app.js`
-- [ ] T012 [US1] Implement searchCompounds() function for case-insensitive name/formula matching in `src/js/app.js`
-- [ ] T013 [US1] Create search results dropdown/list UI component that displays filtered compounds in `src/index.html` and `src/css/styles.css`
-- [ ] T014 [US1] Display compound properties (name, formula, MW, LHV) in search results in `src/js/app.js`
-- [ ] T015 [US1] Implement category filter dropdown with all 15 categories in `src/index.html` and `src/js/app.js`
-- [ ] T016 [US1] Implement compound selection - click/tap adds compound to composition entries array (with duplicate check to prevent same compound twice) in `src/js/app.js`
-- [ ] T017 [US1] Create composition list UI section showing selected compounds with their properties in `src/index.html` and `src/css/styles.css`
-- [ ] T018 [US1] Render selected compounds in composition list with name, formula, MW, LHV displayed in `src/js/app.js`
+- [x] T011 [US1] Create compound search input field with debounced event handler (150ms) in `src/index.html` and `src/js/app.js`
+- [x] T012 [US1] Implement searchCompounds() function for case-insensitive name/formula matching in `src/js/app.js`
+- [x] T013 [US1] Create search results dropdown/list UI component that displays filtered compounds in `src/index.html` and `src/css/styles.css`
+- [x] T014 [US1] Display compound properties (name, formula, MW, LHV) in search results in `src/js/app.js`
+- [x] T015 [US1] Implement category filter dropdown with all 15 categories in `src/index.html` and `src/js/app.js`
+- [x] T016 [US1] Implement compound selection - click/tap adds compound to composition entries array (with duplicate check to prevent same compound twice) in `src/js/app.js`
+- [x] T017 [US1] Create composition list UI section showing selected compounds with their properties in `src/index.html` and `src/css/styles.css`
+- [x] T018 [US1] Render selected compounds in composition list with name, formula, MW, LHV displayed in `src/js/app.js`
 
 **Checkpoint**: User Story 1 complete - users can search, filter, and select compounds
 
@@ -72,13 +72,13 @@
 
 ### Implementation for User Story 2
 
-- [ ] T019 [US2] Create input basis toggle (Mole % / Mass %) with default "Mole %" selected in `src/index.html` and `src/css/styles.css`
-- [ ] T020 [US2] Implement basis toggle state management and UI update in `src/js/app.js`
-- [ ] T021 [US2] Add percentage input field (type="number", step="0.01", min="0", max="100") for each composition entry in `src/js/app.js`
-- [ ] T022 [US2] Implement real-time input change handlers that update composition state in `src/js/app.js`
-- [ ] T023 [US2] Create running total display showing sum of all input percentages in `src/index.html` and `src/js/app.js`
-- [ ] T024 [US2] Implement visual warning state (color/icon) when total differs from 100% in `src/css/styles.css` and `src/js/app.js`
-- [ ] T025 [US2] Set input fields to use numeric keyboard on mobile (inputmode="decimal") in `src/index.html`
+- [x] T019 [US2] Create input basis toggle (Mole % / Mass %) with default "Mole %" selected in `src/index.html` and `src/css/styles.css`
+- [x] T020 [US2] Implement basis toggle state management and UI update in `src/js/app.js`
+- [x] T021 [US2] Add percentage input field (type="number", step="0.01", min="0", max="100") for each composition entry in `src/js/app.js`
+- [x] T022 [US2] Implement real-time input change handlers that update composition state in `src/js/app.js`
+- [x] T023 [US2] Create running total display showing sum of all input percentages in `src/index.html` and `src/js/app.js`
+- [x] T024 [US2] Implement visual warning state (color/icon) when total differs from 100% in `src/css/styles.css` and `src/js/app.js`
+- [x] T025 [US2] Set input fields to use numeric keyboard on mobile (inputmode="decimal") in `src/index.html`
 
 **Checkpoint**: User Story 2 complete - users can enter and see totals with validation warnings
 
@@ -92,11 +92,11 @@
 
 ### Implementation for User Story 3
 
-- [ ] T026 [US3] Add converted value display column in composition table/list in `src/index.html` and `src/css/styles.css`
-- [ ] T027 [US3] Implement automatic recalculation of converted values on every input change in `src/js/app.js`
-- [ ] T028 [US3] Display converted percentages with 2 decimal places alongside input values in `src/js/app.js`
-- [ ] T029 [US3] Implement basis switch conversion - convert all input values to equivalent in new basis in `src/js/app.js`
-- [ ] T030 [US3] Add clear column headers indicating which column is Input vs Calculated in `src/index.html`
+- [x] T026 [US3] Add converted value display column in composition table/list in `src/index.html` and `src/css/styles.css`
+- [x] T027 [US3] Implement automatic recalculation of converted values on every input change in `src/js/app.js`
+- [x] T028 [US3] Display converted percentages with 2 decimal places alongside input values in `src/js/app.js`
+- [x] T029 [US3] Implement basis switch conversion - convert all input values to equivalent in new basis in `src/js/app.js`
+- [x] T030 [US3] Add clear column headers indicating which column is Input vs Calculated in `src/index.html`
 
 **Checkpoint**: User Story 3 complete - automatic mole%/mass% conversion works in real-time
 
@@ -110,13 +110,13 @@
 
 ### Implementation for User Story 4
 
-- [ ] T031 [US4] Create results section UI with clearly labeled output areas in `src/index.html` and `src/css/styles.css`
-- [ ] T032 [US4] Display average molecular weight (g/mol) with 2 decimal places in `src/js/app.js`
-- [ ] T033 [US4] Display stream LHV mass basis (MJ/kg) with 2 decimal places in `src/js/app.js`
-- [ ] T034 [US4] Display stream LHV volume basis (MJ/m³) with 2 decimal places in `src/js/app.js`
-- [ ] T035 [US4] Add standard conditions note (0°C, 1 atm, 22.414 L/mol) below volume LHV in `src/index.html`
-- [ ] T036 [US4] Implement automatic stream properties update on any composition change in `src/js/app.js`
-- [ ] T037 [US4] Style results section distinctly from input areas (green-tinted background per research.md) in `src/css/styles.css`
+- [x] T031 [US4] Create results section UI with clearly labeled output areas in `src/index.html` and `src/css/styles.css`
+- [x] T032 [US4] Display average molecular weight (g/mol) with 2 decimal places in `src/js/app.js`
+- [x] T033 [US4] Display stream LHV mass basis (MJ/kg) with 2 decimal places in `src/js/app.js`
+- [x] T034 [US4] Display stream LHV volume basis (MJ/m³) with 2 decimal places in `src/js/app.js`
+- [x] T035 [US4] Add standard conditions note (0°C, 1 atm, 22.414 L/mol) below volume LHV in `src/index.html`
+- [x] T036 [US4] Implement automatic stream properties update on any composition change in `src/js/app.js`
+- [x] T037 [US4] Style results section distinctly from input areas (green-tinted background per research.md) in `src/css/styles.css`
 
 **Checkpoint**: User Story 4 complete - P1 stories done, core MVP functional
 
@@ -130,9 +130,9 @@
 
 ### Implementation for User Story 5
 
-- [ ] T038 [US5] Enhance composition row to display all properties (name, formula, MW, LHV) in `src/css/styles.css`
-- [ ] T039 [US5] Create expandable/collapsible detail view for additional properties (category, CAS) on row click in `src/js/app.js`
-- [ ] T040 [US5] Add proper units display (g/mol, MJ/kg) next to values in `src/index.html`
+- [x] T038 [US5] Enhance composition row to display all properties (name, formula, MW, LHV) in `src/css/styles.css`
+- [x] T039 [US5] Create expandable/collapsible detail view for additional properties (category, CAS) on row click in `src/js/app.js`
+- [x] T040 [US5] Add proper units display (g/mol, MJ/kg) next to values in `src/index.html`
 
 **Checkpoint**: User Story 5 complete - component properties clearly visible
 
@@ -146,12 +146,12 @@
 
 ### Implementation for User Story 6
 
-- [ ] T041 [US6] Implement mobile-first base styles (single column layout) in `src/css/styles.css`
-- [ ] T042 [US6] Add tablet breakpoint (640px) with optimized spacing in `src/css/styles.css`
-- [ ] T043 [US6] Add desktop breakpoint (1024px) with two-column grid layout in `src/css/styles.css`
-- [ ] T044 [US6] Ensure all touch targets are minimum 44x44 pixels in `src/css/styles.css`
-- [ ] T045 [US6] Optimize composition table for narrow screens (stack or scroll horizontally) in `src/css/styles.css`
-- [ ] T046 [US6] Test and fix any overflow issues at 320px width in `src/css/styles.css`
+- [x] T041 [US6] Implement mobile-first base styles (single column layout) in `src/css/styles.css`
+- [x] T042 [US6] Add tablet breakpoint (640px) with optimized spacing in `src/css/styles.css`
+- [x] T043 [US6] Add desktop breakpoint (1024px) with two-column grid layout in `src/css/styles.css`
+- [x] T044 [US6] Ensure all touch targets are minimum 44x44 pixels in `src/css/styles.css`
+- [x] T045 [US6] Optimize composition table for narrow screens (stack or scroll horizontally) in `src/css/styles.css`
+- [x] T046 [US6] Test and fix any overflow issues at 320px width in `src/css/styles.css`
 
 **Checkpoint**: User Story 6 complete - responsive design works across devices
 
@@ -165,13 +165,13 @@
 
 ### Implementation for User Story 7
 
-- [ ] T047 [US7] Apply color scheme from research.md (primary blue, yellow inputs, green outputs) in `src/css/styles.css`
-- [ ] T048 [US7] Set typography with readable system font stack and appropriate sizes in `src/css/styles.css`
-- [ ] T049 [US7] Ensure text contrast meets WCAG AA (4.5:1 ratio) in `src/css/styles.css`
-- [ ] T050 [US7] Add hover and focus states for all interactive elements in `src/css/styles.css`
-- [ ] T051 [US7] Style input fields with yellow-tinted background for input distinction in `src/css/styles.css`
-- [ ] T052 [US7] Add visual hierarchy with proper spacing, borders, and section separation in `src/css/styles.css`
-- [ ] T053 [US7] Add application header/title with professional branding in `src/index.html`
+- [x] T047 [US7] Apply color scheme from research.md (primary blue, yellow inputs, green outputs) in `src/css/styles.css`
+- [x] T048 [US7] Set typography with readable system font stack and appropriate sizes in `src/css/styles.css`
+- [x] T049 [US7] Ensure text contrast meets WCAG AA (4.5:1 ratio) in `src/css/styles.css`
+- [x] T050 [US7] Add hover and focus states for all interactive elements in `src/css/styles.css`
+- [x] T051 [US7] Style input fields with yellow-tinted background for input distinction in `src/css/styles.css`
+- [x] T052 [US7] Add visual hierarchy with proper spacing, borders, and section separation in `src/css/styles.css`
+- [x] T053 [US7] Add application header/title with professional branding in `src/index.html`
 
 **Checkpoint**: User Story 7 complete - professional visual design applied
 
@@ -185,9 +185,9 @@
 
 ### Implementation for User Story 8
 
-- [ ] T054 [US8] Add remove button (X icon or trash) to each composition row in `src/index.html` and `src/css/styles.css`
-- [ ] T055 [US8] Implement removeCompound() function that removes entry and triggers recalculation in `src/js/app.js`
-- [ ] T056 [US8] Ensure remove button meets 44x44px touch target on mobile in `src/css/styles.css`
+- [x] T054 [US8] Add remove button (X icon or trash) to each composition row in `src/index.html` and `src/css/styles.css`
+- [x] T055 [US8] Implement removeCompound() function that removes entry and triggers recalculation in `src/js/app.js`
+- [x] T056 [US8] Ensure remove button meets 44x44px touch target on mobile in `src/css/styles.css`
 
 **Checkpoint**: User Story 8 complete - users can remove components
 
@@ -201,10 +201,10 @@
 
 ### Implementation for User Story 9
 
-- [ ] T057 [US9] Create preset selector dropdown/buttons in UI in `src/index.html` and `src/css/styles.css`
-- [ ] T058 [US9] Implement loadPreset() function that replaces current composition in `src/js/app.js`
-- [ ] T059 [US9] Add confirmation dialog before replacing existing composition with preset in `src/js/app.js`
-- [ ] T060 [US9] Display preset name and description in selector in `src/js/app.js`
+- [x] T057 [US9] Create preset selector dropdown/buttons in UI in `src/index.html` and `src/css/styles.css`
+- [x] T058 [US9] Implement loadPreset() function that replaces current composition in `src/js/app.js`
+- [x] T059 [US9] Add confirmation dialog before replacing existing composition with preset in `src/js/app.js`
+- [x] T060 [US9] Display preset name and description in selector in `src/js/app.js`
 
 **Checkpoint**: User Story 9 complete - all user stories implemented
 
@@ -214,14 +214,14 @@
 
 **Purpose**: Final refinements and validation
 
-- [ ] T061 Handle edge case: display placeholder/empty state when no components selected in `src/js/app.js`
-- [ ] T062 Handle edge case: 0% component value (show but don't contribute to calculations) in `src/js/app.js`
-- [ ] T063 Handle edge case: non-combustible components (N2, CO2) with zero LHV in `src/js/calculations.js`
-- [ ] T064 [P] Add number formatting with appropriate decimal places (2 for percentages, MW, LHV) in `src/js/app.js`
-- [ ] T065 [P] Validate calculations against Excel test cases (H2/O2 50/50, Natural Gas, Pure Methane) in `tests/manual/test-cases.md`
-- [ ] T066 Run quickstart.md validation - open in browser, complete full workflow in `src/index.html`
-- [ ] T067 Cross-browser testing (Chrome, Firefox, Safari, Edge) documented
-- [ ] T068 Mobile device testing (iOS Safari, Android Chrome) documented
+- [x] T061 Handle edge case: display placeholder/empty state when no components selected in `src/js/app.js`
+- [x] T062 Handle edge case: 0% component value (show but don't contribute to calculations) in `src/js/app.js`
+- [x] T063 Handle edge case: non-combustible components (N2, CO2) with zero LHV in `src/js/calculations.js`
+- [x] T064 [P] Add number formatting with appropriate decimal places (2 for percentages, MW, LHV) in `src/js/app.js`
+- [x] T065 [P] Validate calculations against Excel test cases (H2/O2 50/50, Natural Gas, Pure Methane) in `tests/manual/test-cases.md`
+- [x] T066 Run quickstart.md validation - open in browser, complete full workflow in `src/index.html`
+- [x] T067 Cross-browser testing (Chrome, Firefox, Safari, Edge) documented
+- [x] T068 Mobile device testing (iOS Safari, Android Chrome) documented
 
 ---
 

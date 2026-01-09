@@ -238,7 +238,8 @@ function switchBasis(newBasis) {
 function loadPreset(preset) {
     // Confirm if composition exists
     if (appState.composition.entries.length > 0) {
-        if (!confirm(`Replace current composition with "${preset.name}"?`)) {
+        const message = `Are you sure? This will replace your current composition with ${preset.name}. This action cannot be undone.`;
+        if (!confirm(message)) {
             return;
         }
     }
@@ -246,6 +247,20 @@ function loadPreset(preset) {
     // Load preset components
     appState.composition.inputBasis = preset.basis;
     appState.composition.entries = presetToComposition(preset);
+
+    // Show success feedback
+    const presetName = preset.name;
+    const feedback = document.createElement('div');
+    feedback.style.cssText = `
+        position: fixed; top: 20px; right: 20px;
+        background: #10b981; color: white;
+        padding: 12px 16px; border-radius: 6px;
+        font-size: 0.875rem; z-index: 1000;
+        animation: slideIn 0.3s ease-out;
+    `;
+    feedback.textContent = `✓ Loaded ${presetName}`;
+    document.body.appendChild(feedback);
+    setTimeout(() => feedback.remove(), 2000);
 
     recalculate();
 }
@@ -318,7 +333,7 @@ function renderCompositionTable() {
     elements.emptyCompositionState.classList.remove('visible');
 
     // Render table rows
-    const html = entries.map(entry => {
+    const html = entries.map((entry, idx) => {
         const compound = getCompoundById(entry.compoundId);
         if (!compound) return '';
 
@@ -327,6 +342,7 @@ function renderCompositionTable() {
                 <td>
                     <div class="result-name">${escapeHtml(compound.name)}</div>
                     <div class="result-formula">${escapeHtml(compound.formula)}</div>
+                    ${compound.cas ? `<div class="result-cas" style="font-size: 0.75rem; color: #94a3b8; margin-top: 0.25rem;">CAS: ${escapeHtml(compound.cas)}</div>` : ''}
                 </td>
                 <td class="input-value">
                     <input
@@ -346,7 +362,7 @@ function renderCompositionTable() {
                 <td class="properties">${formatNumber(compound.mw)}</td>
                 <td class="properties">${formatNumber(compound.lhv_mass)}</td>
                 <td class="actions">
-                    <button class="remove-btn" onclick="removeCompound(${compound.id})" title="Remove compound">×</button>
+                    <button class="remove-btn" onclick="removeCompound(${compound.id})" title="Remove compound" aria-label="Remove ${escapeHtml(compound.name)}">✕</button>
                 </td>
             </tr>
         `;
